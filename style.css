@@ -71,7 +71,7 @@ input {
     margin-bottom: 12px;
     border: 1.5px solid #c4b5fd;
     border-radius: 8px;
-    font-size: 0.95rem;
+    font-size: 1rem;
     background-color: #ffffff;
     color: #1e1b4b;
     outline: none;
@@ -85,12 +85,12 @@ input:focus {
 
 button {
     width: 100%;
-    padding: 11px;
+    padding: 12px;
     border: none;
     border-radius: 8px;
     background: linear-gradient(90deg, #7c3aed, #2563eb);
     color: #ffffff;
-    font-size: 0.95rem;
+    font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
     transition: transform 0.15s, opacity 0.2s;
@@ -120,6 +120,8 @@ ul#lista li {
     margin-bottom: 8px;
     color: #1e3a8a;
     font-size: 0.95rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 ul#lista li del {
@@ -143,7 +145,34 @@ ul#lista li del {
     margin-top: 10px;
 }
 
-
 #mensagem:empty {
     display: none;
+}
+
+/* Responsividade para celulares e telas pequenas */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+    main {
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+    h2 {
+        font-size: 1.4rem;
+        margin-bottom: 18px;
+    }
+    div {
+        padding: 14px;
+        margin-bottom: 14px;
+    }
+    h3 {
+        font-size: 1rem;
+    }
+    button {
+        padding: 12px;
+    }
+    #total {
+        text-align: center;
+    }
 }
